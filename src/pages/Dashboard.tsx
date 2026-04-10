@@ -64,7 +64,7 @@ const Dashboard = ({ debts, addDebt }: Props) => {
         <div className="text-center space-y-2 animate-slide-up">
           <div className="inline-flex items-center gap-2 rounded-full bg-secondary px-3 py-1 text-xs font-medium text-muted-foreground">
             <Sparkles className="h-3 w-3 text-primary" />
-            Debt Reality Tool
+            Debt Tool
           </div>
 
           {sortedDebts.length > 0 ? (
